@@ -121,8 +121,16 @@ metric is **ink occupancy F1** (and glyph accuracy on ink cells):
 
 ## Results
 
-_See [`RESULTS.md`](RESULTS.md) and `runs/` for the numbers, sample renders, and the
-saved checkpoint from a reference run._
+Full findings in [`RESULTS.md`](RESULTS.md); reference artifacts in [`runs/`](runs/).
+Bottom line from the reference run:
+
+- ✅ **Parameter efficiency** — looped core (199k params) matches an unshared
+  fixed-depth-8 core (1.59M, **8×**) at equal quality (SETTLE ink-F1 0.931 vs 0.932).
+- ✅ **Depth scaling** — more loops help, and **help harder transitions more**
+  (gain +0.026 easy → +0.058 hard); harder transitions need more loops to plateau.
+- ✅ **Spectral stability** — ρ(Ā)=0.51, latent grows only 1.11× over a 24-step rollout.
+- ❌ **Learned adaptive exit** — did *not* track difficulty (corr −0.25); ran near max
+  depth. The depth *benefit* is real, but the automatic gate to exploit it didn't emerge.
 
 ## Repo layout
 

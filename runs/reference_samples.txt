@@ -1,0 +1,75 @@
+=== SETTLE | label=buildings-and-places pred_meaning=buildings-and-places | true_difficulty=11 adaptive_depth=20 ===
+INPUT                     PREDICTED                 TRUE
+                                                    
+                                                    
+                                                    
+            _____                                   
+           |_/_\_|                                  
+            || ||                                   
+            || ||                                   
+            ||=||                                   
+    ] #   e || ||                                   
+  )           A                                     
+   O        c     I                                 
+   ^  @         : p                    ____                       _
+             b         >              ___\\_                    _|/|_
+x                                    _|||||__                  _|||||\
+       i                           _||||||||I_                _||||=|||__
+        ^         {       x))^^@@i^eecbbA|:U{I|  >  x)O^]#@i^|e|cbA|:p{I_| >
+
+=== SETTLE | label=animals pred_meaning=animals | true_difficulty=8 adaptive_depth=20 ===
+INPUT                     PREDICTED                 TRUE
+                                                    
+                                                    
+                                                    
+              (                                     
+             `-`-.                                  
+             '( @ >                                 
+              _) (                                  
+             /    )                                 
+ k  )       /_,' :/   o                             
+   b e   W    \  /   q [                            
+         { ===m""m===                   _           
+             `                         `(                         (`-
+k         c   V   U  #                 `-`@(                     `(-@(.
+                                      //\'@:/>                  '__'):)>
+  _  c    .               kk       W=//`m""m====o       )    W //=\,"m//= o
+                 b        kk_b)ce {{.==mV""bU==#o[  kk_bec  {c.==`Vm"bU==#q[
+
+=== SETTLE | label=animals pred_meaning=animals | true_difficulty=12 adaptive_depth=20 ===
+INPUT                     PREDICTED                 TRUE
+                                                    
+  / _ \                                             
+\_\(_)/_/                                           
+ _//o\\_ Max                                        
+  /   \                                             
+                                                    
+                                                    
+                                                    
+               /  W                                 
+    K       _   0  h  #                             
+ .                * W                               
+   Y                                                
+      $@U   m   7   X       / _\_                       _
+                  "L      \_//_\\_/                  /\(_)/\/
+          v               \_//o\\\_M\xx   0 WhW ##  \_///o\\_Max      Wh
+   g                   =  \.YgK\$@UUvmm//77*"LXW#=  _.YgK\$@U_v_m /07*"LXW#=
+
+=== SETTLE | label=animals pred_meaning=animals | true_difficulty=14 adaptive_depth=1 ===
+INPUT                     PREDICTED                 TRUE
+         &_--~- ,_                                  
+         {        ",                                
+         (  )_ ,{ ,_@                               
+          |/  {|\{                                  
+          ""   " "                                  
+                                                    
+                                                    
+                                                    
+          s                                         
+K    -    9    _ #                                  
+ I    O        ]                                    
+   *              ,   ^)                            
+      wV                                -,__,       
+                                   {_--~-,"___"               _--~-,{_ ,
+}                         K       {{"--_"|"""_"MM   K       &{|/)_,|\","@
+                     9    && *--OV("9""____",,"9^)  }I *-OwV(s9""{_]"#,{_9^)
